@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- [已填入] 修改標題 -->
+    <title>蔡承宥 - 個人線上履歷</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: tailwind.colors.neutral, 
+                        slate: tailwind.colors.slate,   
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out',
+                        'blob': 'blob 7s infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        [data-lucide] { width: 24px; height: 24px; }
+        .gradient-text {
+            background: linear-gradient(135deg, #171717 0%, #525252 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50/50 font-sans text-slate-800 antialiased selection:bg-slate-200">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- [已填入] 姓名 -->
+            <a href="#home" class="text-xl font-bold text-slate-900 tracking-tight hover:text-slate-600 transition-colors">
+                蔡承宥
+            </a>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">關於我</a>
+                <a href="#skills" class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">專業技能</a>
+                <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">專案作品</a>
+                <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-slate-900 transition-colors">聯絡方式</a>
+            </div>
+
+            <a href="#contact" class="hidden md:block bg-slate-900 text-white px-5 py-2.5 rounded-full text-sm font-medium shadow-lg shadow-slate-200 hover:bg-slate-800 hover:shadow-xl transition-all transform hover:-translate-y-0.5">
+                與我聯絡
+            </a>
+
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-slate-700 hover:text-slate-900 p-2">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-slate-100 shadow-xl absolute top-full left-0 w-full animate-fade-in-up">
+            <a href="#about" class="block px-6 py-4 text-slate-600 hover:bg-slate-50 font-medium">關於我</a>
+            <a href="#skills" class="block px-6 py-4 text-slate-600 hover:bg-slate-50 font-medium">專業技能</a>
+            <a href="#projects" class="block px-6 py-4 text-slate-600 hover:bg-slate-50 font-medium">專案作品</a>
+            <a href="#contact" class="block px-6 py-4 text-slate-600 hover:bg-slate-50 font-medium">聯絡方式</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="min-h-[85vh] flex items-center relative overflow-hidden bg-gradient-to-b from-white to-slate-50">
+            <!-- 背景裝飾 -->
+            <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-slate-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
+            <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 bg-gray-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+
+            <div class="container mx-auto px-6 py-12 md:py-20 relative z-10">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                    <div class="md:w-1/2 space-y-8 text-center md:text-left animate-fade-in-up">
+                        <div class="inline-block px-4 py-1.5 rounded-full bg-slate-100 text-slate-600 text-sm font-medium mb-2 border border-slate-200">
+                            👋 歡迎來到我的個人網站
+                        </div>
+                        <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tight text-slate-900">
+                            您好，我是<br>
+                            <!-- [已填入] 姓名 -->
+                            <span class="gradient-text">蔡承宥</span>
+                        </h1>
+                        <div class="space-y-4">
+                            <p class="text-2xl md:text-3xl font-medium text-slate-700">
+                                <!-- [已填入] 職稱 -->
+                                學生
+                            </p>
+                            <p class="text-lg text-slate-500 max-w-lg mx-auto md:mx-0 leading-relaxed">
+                                <!-- [已填入] 一句話介紹 -->
+                                我是蔡承宥，目前就讀靜宜大學人工智慧學系
+                            </p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row justify-center md:justify-start gap-4 pt-4">
+                            <a href="#projects" class="group bg-slate-900 text-white px-8 py-4 rounded-full shadow-lg shadow-slate-300/50 hover:bg-slate-800 hover:shadow-xl transition-all transform hover:-translate-y-1 text-lg font-medium flex items-center justify-center gap-2">
+                                查看我的作品 
+                                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                            </a>
+                            <a href="#contact" class="bg-white text-slate-800 border border-slate-200 px-8 py-4 rounded-full shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all transform hover:-translate-y-1 text-lg font-medium">
+                                聯絡我
+                            </a>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 flex justify-center animate-fade-in-up" style="animation-delay: 0.2s;">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-slate-200 to-transparent rounded-full blur-2xl opacity-60 transform scale-110"></div>
+                            <!-- [已填入] 大頭貼 (使用 Postimg 直接連結) -->
+                            <img src="https://i.postimg.cc/t7gh9jFp/S-54837275.jpg" 
+                                 alt="個人照片" 
+                                 class="relative rounded-full w-64 h-64 md:w-96 md:h-96 object-cover shadow-2xl border-4 border-white ring-1 ring-slate-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="py-24 md:py-32 bg-white relative">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">關於我 (About Me)</h2>
+                    <div class="w-20 h-1.5 bg-slate-900 mx-auto rounded-full"></div>
+                </div>
+                
+                <div class="bg-slate-50/50 rounded-3xl p-8 md:p-12 border border-slate-100 max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12 hover:shadow-xl transition-shadow duration-500">
+                    <!-- [已填入] 關於我配圖 (使用 Placeholder) -->
+                    <div class="relative group">
+                        <div class="absolute -inset-2 bg-gradient-to-r from-slate-200 to-gray-200 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                        <img src="https://placehold.co/600x600/555/FFF?text=About+Me" 
+                             alt="關於我" 
+                             class="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl object-cover shadow-lg filter grayscale hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    
+                    <div class="flex-1 space-y-8">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <span class="p-2 bg-white rounded-lg shadow-sm text-slate-900">
+                                    <i data-lucide="award"></i>
+                                </span>
+                                <h3 class="text-2xl font-bold text-slate-900">我的理念</h3>
+                            </div>
+                            <p class="text-lg text-slate-600 leading-relaxed pl-4 border-l-4 border-slate-300 italic">
+                                <!-- [已填入] 我的理念 -->
+                                "保持好奇心，用程式碼解決生活中的問題。"
+                            </p>
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <span class="p-2 bg-white rounded-lg shadow-sm text-slate-900">
+                                    <i data-lucide="book-open"></i>
+                                </span>
+                                <h3 class="text-2xl font-bold text-slate-900">經驗與背景</h3>
+                            </div>
+                            <p class="text-slate-600 leading-relaxed text-lg">
+                                <!-- [已填入] 詳細經驗介紹 -->
+                                目前專注於人工智慧與網頁開發的學習。在校期間積極參與各類程式設計課程，喜歡挑戰新技術，並致力於將 AI 應用於實際場景中。課餘時間也熱愛研究德州撲克策略，培養邏輯思考能力。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 md:py-32 bg-slate-900 text-white relative overflow-hidden">
+            <!-- 背景裝飾 -->
+            <div class="absolute inset-0 overflow-hidden">
+                <div class="absolute -top-24 -left-24 w-96 h-96 bg-slate-800 rounded-full blur-3xl opacity-50"></div>
+                <div class="absolute bottom-0 right-0 w-80 h-80 bg-slate-800 rounded-full blur-3xl opacity-50"></div>
+            </div>
+
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">專業技能 (Skills)</h2>
+                    <div class="w-20 h-1.5 bg-slate-500 mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+                    <!-- [已填入] 技能 1~5 -->
+                    <div class="group bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 hover:border-slate-500 transition-all hover:bg-slate-800 hover:-translate-y-1 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-slate-900">01</span>
+                        </div>
+                        <span class="text-lg font-medium text-slate-200 group-hover:text-white">HTML</span>
+                    </div>
+
+                    <div class="group bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 hover:border-slate-500 transition-all hover:bg-slate-800 hover:-translate-y-1 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-slate-900">02</span>
+                        </div>
+                        <span class="text-lg font-medium text-slate-200 group-hover:text-white">CSS</span>
+                    </div>
+
+                    <div class="group bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 hover:border-slate-500 transition-all hover:bg-slate-800 hover:-translate-y-1 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-slate-900">03</span>
+                        </div>
+                        <span class="text-lg font-medium text-slate-200 group-hover:text-white">PHP</span>
+                    </div>
+
+                    <div class="group bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 hover:border-slate-500 transition-all hover:bg-slate-800 hover:-translate-y-1 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-slate-900">04</span>
+                        </div>
+                        <span class="text-lg font-medium text-slate-200 group-hover:text-white">JS</span>
+                    </div>
+
+                    <div class="group bg-slate-800/50 backdrop-blur-sm p-8 rounded-2xl border border-slate-700 hover:border-slate-500 transition-all hover:bg-slate-800 hover:-translate-y-1 flex flex-col items-center justify-center gap-4">
+                        <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="text-2xl font-bold text-slate-900">05</span>
+                        </div>
+                        <span class="text-lg font-medium text-slate-200 group-hover:text-white">德州撲克</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24 md:py-32 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">專案作品 (Projects)</h2>
+                    <div class="w-20 h-1.5 bg-slate-900 mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- [已填入] 專案 1 -->
+                    <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-2">
+                        <div class="relative overflow-hidden h-56">
+                            <div class="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors z-10"></div>
+                            <img src="https://placehold.co/600x400/000/FFF?text=Apple+Design" alt="參與蘋果官網設計" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">參與蘋果官網設計</h3>
+                            <p class="text-slate-600 leading-relaxed mb-6 flex-grow line-clamp-3">
+                                這是課堂練習作品，主要負責 P賈博斯的大頭像處理與版面切版，重現蘋果極簡風格的設計美學。
+                            </p>
+                            <div class="space-y-4">
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">PS</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">CSS</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">HTML</span>
+                                </div>
+                                <div class="pt-4 border-t border-slate-100 flex justify-end">
+                                    <a href="#" class="inline-flex items-center text-slate-900 font-semibold hover:text-slate-600 transition-colors">
+                                        查看詳情 <i data-lucide="external-link" class="ml-2 w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- [已填入] 專案 2 (AI 手寫數字辨識 - Demo Data) -->
+                    <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-2">
+                        <div class="relative overflow-hidden h-56">
+                            <div class="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors z-10"></div>
+                            <img src="https://placehold.co/600x400/222/FFF?text=AI+MNIST" alt="AI 手寫數字辨識系統" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">AI 手寫數字辨識系統</h3>
+                            <p class="text-slate-600 leading-relaxed mb-6 flex-grow line-clamp-3">
+                                使用 Python 與 TensorFlow 訓練卷積神經網路 (CNN)，實現對 MNIST 手寫數字資料集的高準確率辨識。
+                            </p>
+                            <div class="space-y-4">
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">Python</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">TensorFlow</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">OpenCV</span>
+                                </div>
+                                <div class="pt-4 border-t border-slate-100 flex justify-end">
+                                    <a href="#" class="inline-flex items-center text-slate-900 font-semibold hover:text-slate-600 transition-colors">
+                                        查看詳情 <i data-lucide="external-link" class="ml-2 w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- [新增] 專案 3 (德州撲克機率計算器) -->
+                    <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-2">
+                        <div class="relative overflow-hidden h-56">
+                            <div class="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors z-10"></div>
+                            <img src="https://placehold.co/600x400/1e293b/FFF?text=Poker+Calc" alt="德州撲克機率計算器" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">德州撲克機率計算器</h3>
+                            <p class="text-slate-600 leading-relaxed mb-6 flex-grow line-clamp-3">
+                                結合對撲克的熱愛與程式技術，開發出能即時計算勝率的輔助工具。使用蒙地卡羅演算法模擬數萬局賽果，幫助玩家做出最佳決策。
+                            </p>
+                            <div class="space-y-4">
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">Python</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">Algorithm</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">Statistics</span>
+                                </div>
+                                <div class="pt-4 border-t border-slate-100 flex justify-end">
+                                    <a href="#" class="inline-flex items-center text-slate-900 font-semibold hover:text-slate-600 transition-colors">
+                                        查看詳情 <i data-lucide="external-link" class="ml-2 w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- [新增] 專案 4 (智慧校園 LINE Bot) -->
+                    <div class="group bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-2">
+                        <div class="relative overflow-hidden h-56">
+                            <div class="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors z-10"></div>
+                            <img src="https://placehold.co/600x400/065f46/FFF?text=Line+Bot" alt="智慧校園 LINE Bot" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-8 flex-grow flex flex-col">
+                            <h3 class="text-2xl font-bold text-slate-900 mb-3">智慧校園 LINE Bot</h3>
+                            <p class="text-slate-600 leading-relaxed mb-6 flex-grow line-clamp-3">
+                                為了解決同學查詢校車與校內資訊的不便，開發了這款聊天機器人。整合了學校公開 API 與爬蟲技術，提供即時到站資訊與圖書館空位查詢。
+                            </p>
+                            <div class="space-y-4">
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">Node.js</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">LINE API</span>
+                                    <span class="bg-slate-100 text-slate-700 text-xs font-semibold px-3 py-1 rounded-full border border-slate-200">Web Scraping</span>
+                                </div>
+                                <div class="pt-4 border-t border-slate-100 flex justify-end">
+                                    <a href="#" class="inline-flex items-center text-slate-900 font-semibold hover:text-slate-600 transition-colors">
+                                        查看詳情 <i data-lucide="external-link" class="ml-2 w-4 h-4"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 md:py-32 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto text-center">
+                    <div class="inline-block p-4 rounded-full bg-slate-50 mb-6">
+                        <i data-lucide="mail-open" class="w-8 h-8 text-slate-900"></i>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">聯絡方式 (Contact)</h2>
+                    <p class="text-xl text-slate-600 mb-12 max-w-2xl mx-auto">
+                        有任何合作機會或問題嗎？歡迎填寫下方表單，或直接透過 Email 與我聯繫。
+                    </p>
+
+                    <div class="grid md:grid-cols-5 gap-12 text-left">
+                        <div class="md:col-span-2 space-y-8 bg-slate-50 p-8 rounded-2xl border border-slate-100">
+                            <div>
+                                <h4 class="font-bold text-slate-900 mb-2">Email</h4>
+                                <a href="mailto:wg20250319@gmail.com" class="text-slate-600 hover:text-slate-900 transition-colors break-all">
+                                    wg20250319@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="md:col-span-3">
+                            <form action="https://formspree.io/f/xdanonnd" method="POST" class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-bold text-slate-700 mb-2">您的姓名</label>
+                                    <input type="text" name="name" required placeholder="怎麼稱呼您？" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-2 focus:ring-slate-100 outline-none transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-slate-700 mb-2">電子郵件</label>
+                                    <input type="email" name="email" required placeholder="example@email.com" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-2 focus:ring-slate-100 outline-none transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-slate-700 mb-2">留言訊息</label>
+                                    <textarea name="message" rows="4" required placeholder="想對我說些什麼..." class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 focus:border-slate-400 focus:ring-2 focus:ring-slate-100 outline-none transition-all resize-none"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-slate-900 text-white font-bold py-4 px-6 rounded-xl hover:bg-slate-800 transition-all transform hover:-translate-y-0.5 shadow-lg flex justify-center items-center gap-2">
+                                    送出訊息 <i data-lucide="send" class="w-4 h-4"></i>
+                                </button>
+                            </form>
+                        </div>s
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-white border-t border-slate-100 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <!-- [已填入] 姓名 -->
+            <p class="text-slate-500 font-medium">&copy; <span id="current-year"></span> 蔡承宥. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        window.onload = () => {
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+                const menuToggle = document.getElementById('menu-toggle');
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (menuToggle && mobileMenu) {
+                    const menuIcon = menuToggle.querySelector('i');
+                    menuToggle.addEventListener('click', () => {
+                        mobileMenu.classList.toggle('hidden');
+                        const isHidden = mobileMenu.classList.contains('hidden');
+                        if (isHidden) {
+                            menuIcon.setAttribute('data-lucide', 'menu');
+                        } else {
+                            menuIcon.setAttribute('data-lucide', 'x');
+                        }
+                        lucide.createIcons();
+                    });
+                    mobileMenu.querySelectorAll('a').forEach(link => {
+                        link.addEventListener('click', () => {
+                            mobileMenu.classList.add('hidden');
+                            if (menuIcon) {
+                                menuIcon.setAttribute('data-lucide', 'menu');
+                                lucide.createIcons();
+                            }
+                        });
+                    });
+                }
+            }
+            const currentYearElem = document.getElementById('current-year');
+            if (currentYearElem) {
+                currentYearElem.textContent = new Date().getFullYear();
+            }
+        };
+    </script>
+</body>
+</html>
